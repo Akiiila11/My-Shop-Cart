@@ -3,7 +3,6 @@ import Navbar from './components/Navbar'
 import ProductList from './components/ProductList'
 import CartModal from './components/CartModal'
 
-
 function App() {
 
   const [cartItems, setCartItems] = useState([])
